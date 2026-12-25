@@ -4,8 +4,8 @@
       "updates": [
         {
           "version": "1.0.6",
-          "update_link": "https://github.com/samreading/zotero-mindmap/releases/download/1.0.5/zotero-mindmap-plugin.xpi",
-          "update_hash": "sha512:1d33969790fc7ae2b46fc241d7eecf47556baa07aa6650dc8b78977ae43d699dec9c2e0cf6d8a8acbfd95fea65150730ad4efe215203030d793aaf52dda17127",
+          "update_link": "https://github.com/samreading/zotero-mindmap/releases/download/1.0.6/zotero-mindmap-plugin.xpi",
+          "update_hash": "sha512:3812425a36c25e28a06f8ec16e453f66bfefbce4b35aee53d9876869fa1959cfef191b2fa8bf420c0aeaf27d3e648b72d45a6102e13ea76ce01af3cafcc3d7ee",
           "applications": {
             "zotero": {
               "strict_min_version": "6.9.9",
